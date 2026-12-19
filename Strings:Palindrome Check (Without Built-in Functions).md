@@ -32,3 +32,4 @@ else:
 <img width="393" height="226" alt="Screenshot 2026-12-19 220308" src="https://github.com/user-attachments/assets/94144d3e-aef8-49ff-86cd-c73868bfc00a" />
 
 ## Result
+Thus, the Python program to check whether the given string is a palindrome or not without using built-in palindrome checking functions was executed successfully and the output was verified.
